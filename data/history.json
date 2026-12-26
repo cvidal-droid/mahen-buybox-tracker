@@ -2759,5 +2759,16 @@
     "has_buybox_amazon": false,
     "in_stock": true,
     "price": null
+  },
+  {
+    "timestamp": "2026-12-26T08:23:30.920428+00:00",
+    "asin": "B08WK38LGP",
+    "label": "Dinafén Infantil 250ml",
+    "event": "lost",
+    "seller_name": "MAHEN EMPRESA ASOCIADA SL",
+    "seller_type": "third_party",
+    "has_buybox_amazon": false,
+    "in_stock": true,
+    "price": ""
   }
 ]
